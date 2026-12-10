@@ -11,6 +11,41 @@ This page serves as an archive of past talks in the LMS seminar series. It inclu
 
 :::: {.talk-card}
 
+### Christos Athanasiou (Georgia Tech)
+
+**Date and Place:** November 25, 2026 at the Pole Mecanique amphitheatre <br>
+**Title:** Mechanics for Plastics Circularity: Designing Against Variability, Predicting Service Failure & Rethinking Polymer Fracture Criteria
+
+::: {.button}
+
+[<iconify-icon icon="fa-solid:chalkboard" aria-label="announcement"></iconify-icon> Abstract & Bio](Resources/lms-seminar-docs/docs/26-09-12-abstract-announcements/26-1125-Christos/01-lms-seminar-external.pdf){.button target="_blank"}
+
+<!-- [<iconify-icon icon="fa-solid:chalkboard" aria-label="slides"></iconify-icon> Recording](https://sdrive.cnrs.fr/s/LspL5itra83aozH){.button target="_blank"} -->
+
+:::
+::::
+
+:::: {.talk-card}
+
+### Adrian Buganza-Tepole (Columbia University)
+
+**Date and Place:** November 26, 2026 at the Pole Mecanique amphitheatre <br>
+**Title:** Physics-augmented neural network learning of skin biophysics 
+
+::: {.button}
+
+[<iconify-icon icon="fa-solid:chalkboard" aria-label="announcement"></iconify-icon> Abstract & Bio](Resources/lms-seminar-docs/docs/26-09-12-abstract-announcements/26-1126-Adrian/01-lms-seminar-external.pdf){.button target="_blank"}
+
+<!-- [<iconify-icon icon="fa-solid:chalkboard" aria-label="slides"></iconify-icon> Recording](https://sdrive.cnrs.fr/s/LspL5itra83aozH){.button target="_blank"} -->
+
+:::
+
+::::
+
+
+
+:::: {.talk-card}
+
 ### Jorge Grasa (University of Zaragoza)
 
 **Date and Place:** November 19, 2026 at the Pole Mecanique amphitheatre <br>
